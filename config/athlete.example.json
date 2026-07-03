@@ -1,0 +1,27 @@
+{
+  "profile": {
+    "name": "María",
+    "alias": "Mari",
+    "age": 28,
+    "weightKg": 65,
+    "heightCm": 168,
+    "experience": "intermedio"
+  },
+  "goals": {
+    "primary": "hypertrophy",
+    "description": "Ganar masa muscular, 3-4 días por semana",
+    "targetDaysPerWeek": 4
+  },
+  "schedule": {
+    "preferredDays": ["lunes", "martes", "jueves", "viernes"]
+  },
+  "health": {
+    "injuries": [],
+    "limitations": "",
+    "notes": ""
+  },
+  "coaching": {
+    "defaultCoachId": "hypertrophy",
+    "language": "es"
+  }
+}

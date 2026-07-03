@@ -1,0 +1,43 @@
+{
+  "defaultCoachId": "hypertrophy",
+  "repoUrl": "",
+  "language": "es",
+  "coaches": [
+    {
+      "id": "general",
+      "name": "General",
+      "emoji": "🏋️",
+      "description": "Resumen equilibrado: volumen, progresión y próximos pasos."
+    },
+    {
+      "id": "hypertrophy",
+      "name": "Hipertrofia",
+      "emoji": "💪",
+      "description": "Volumen por grupo muscular, series efectivas y balance."
+    },
+    {
+      "id": "strength",
+      "name": "Fuerza",
+      "emoji": "🦾",
+      "description": "Intensidad, progresión de cargas y tendencias de 1RM."
+    },
+    {
+      "id": "powerlifting",
+      "name": "Powerlifting",
+      "emoji": "🏆",
+      "description": "SBD, RPE, fatiga acumulada y preparación de pico."
+    },
+    {
+      "id": "deload",
+      "name": "Deload / Recuperación",
+      "emoji": "🧘",
+      "description": "Fatiga, señales de sobreentrenamiento y cuándo bajar."
+    },
+    {
+      "id": "mind-muscle",
+      "name": "Mente-músculo",
+      "emoji": "🧠",
+      "description": "Conexión muscular, ejercicios óptimos y cues de ejecución."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "training-coach",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "postinstall": "npm run build -w @training-coach/coach-prompts",
+    "coach-lab": "npm run dev --workspace=coach-lab",
+    "build:coach-prompts": "npm run build -w @training-coach/coach-prompts"
+  },
+  "overrides": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  }
+}

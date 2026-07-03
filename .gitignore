@@ -1,0 +1,5 @@
+config/cursor.env
+.DS_Store
+node_modules/
+packages/coach-prompts/dist/
+apps/coach-lab/dist/

@@ -1,0 +1,27 @@
+{
+  "profile": {
+    "name": "",
+    "alias": "",
+    "age": null,
+    "weightKg": null,
+    "heightCm": null,
+    "experience": "intermedio"
+  },
+  "goals": {
+    "primary": "hypertrophy",
+    "description": "",
+    "targetDaysPerWeek": 3
+  },
+  "schedule": {
+    "preferredDays": []
+  },
+  "health": {
+    "injuries": [],
+    "limitations": "",
+    "notes": ""
+  },
+  "coaching": {
+    "defaultCoachId": "hypertrophy",
+    "language": "es"
+  }
+}
